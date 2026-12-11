@@ -1,0 +1,12 @@
+﻿Local RAG Project
+This project is a Retrieval-Augmented Generation system.
+RAG allows an AI model to retrieve relevant information from external documents before generating an answer.
+The system uses:
+- Ollama for running local language models.
+- Llama 3.2 1B for generating answers.
+- nomic-embed-text for creating document embeddings.
+- ChromaDB for storing and searching document vectors.
+The purpose of this project is to allow users to ask questions about their own documents.
+Example:
+Question: Which model generates answers?
+Answer: Llama 3.2 1B generates answers.
